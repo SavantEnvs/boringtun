@@ -1,0 +1,6 @@
+project: savantenvs/boringtun
+target: new_mac
+
+cmds:
+  - cmd: /mayhem/new_mac
+    libfuzzer: true
