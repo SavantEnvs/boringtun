@@ -1,0 +1,9 @@
+project: savantenvs/boringtun
+target: new_mac-buggy-mhh-run-2
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/new_mac-buggy-mhh-run-2/testsuite
+
+cmds:
+  - cmd: /mayhem/new_mac
+    libfuzzer: true
